@@ -1,12 +1,12 @@
 {
-    "id": "fractal-mosaic",
-    "title": "Fractal Mosaic",
-    "pitch": "A fractal mosaic provides infinite-zoom based exploration of your album.",
-    "category": "lab",
-    "href": "index.html",
-    "readme": "README.md",
-    "order": 11,
-    "video": "/videos/demo_mosaic.mp4",
-    "section": "featured",
-    "icon": "FM"
+  "id": "fractal-mosaic",
+  "title": "Fractal Mosaic",
+  "pitch": "A fractal mosaic provides infinite-zoom based exploration of your album.",
+  "category": "lab",
+  "href": "index.html",
+  "readme": "README.md",
+  "order": 11,
+  "video": "/videos/demo_mosaic.mp4",
+  "section": "featured",
+  "icon": "FM"
 }
